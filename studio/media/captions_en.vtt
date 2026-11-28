@@ -1,0 +1,16 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:12.000
+Welcome to FIN-501 Corporate Valuation in Room RM-101. Today we derive Net Present Value and WACC under changing interest rates.
+
+00:00:12.000 --> 00:00:25.000
+Look at the whiteboard formula: NPV equals discounted free cash flows minus initial CapEx C0. Click any formula box to save it to your notes.
+
+00:00:25.000 --> 00:00:38.000
+Notice how Cost of Equity via CAPM uses Risk-Free Rate Rf plus Beta times the Equity Market Risk Premium.
+
+00:00:38.000 --> 00:00:50.000
+Classroom question from Row 2: What happens if project Beta rises from 1.1 to 1.4? WACC increases by 165 bps and terminal value compresses.
+
+00:00:50.000 --> 00:01:00.000
+Key exam takeaway: Always sensitivity-test Terminal Growth g against WACC before signing off an M&A valuation memo.

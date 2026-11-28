@@ -1,0 +1,163 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "FutureCast AI — Modular Smart Classroom, Zero-Leak Vault & Phase-2 LMS Bridge API",
+    "version": "1.2.0",
+    "x-api-schema-revision": "2026.11.1",
+    "description": "Versioned REST, 7-Layer RBAC, Zero-Download Vault & Phase-2 Enterprise LMS Bridge API for Future Varsity Education Group (FVEG)."
+  },
+  "paths": {
+    "/api/v1/bootstrap": {
+      "get": {
+        "summary": "Fetch complete 5-room pilot, 7-layer RBAC, Secure Vault, wallets, telemetry & syllabus state",
+        "tags": [
+          "Core v1"
+        ]
+      }
+    },
+    "/api/v1/vault/resources": {
+      "post": {
+        "summary": "Upload protected PDF, Presentation, Case Study, Post-Notes, Teacher Pack, Workshop or Masterclass brief",
+        "tags": [
+          "Zero-Leak Vault v1"
+        ]
+      }
+    },
+    "/api/v1/vault/resources/{id}/view": {
+      "get": {
+        "summary": "Stream watermarked Canvas page slices (enforces Student vs Faculty-Only & Branch/Vertical RBAC)",
+        "tags": [
+          "Zero-Leak Vault v1"
+        ]
+      }
+    },
+    "/api/v1/vault/resources/{id}/download": {
+      "get": {
+        "summary": "Hard-blocked (HTTP 403) for everyone unless Super Admin or signed Super Admin Consent Token",
+        "tags": [
+          "Zero-Leak Vault v1"
+        ]
+      }
+    },
+    "/api/v1/rbac/consent-requests": {
+      "post": {
+        "summary": "Submit download/export consent request from Layer 3–6 staff to Layer 7 Super Admin",
+        "tags": [
+          "7-Layer RBAC v1"
+        ]
+      }
+    },
+    "/api/v1/rbac/consent-requests/{reqId}/decision": {
+      "post": {
+        "summary": "Layer 7 Super Admin exclusive approval/rejection issuing single-use 15m consent token",
+        "tags": [
+          "7-Layer RBAC v1"
+        ]
+      }
+    },
+    "/api/v1/lms-bridge/catalog-sync": {
+      "get": {
+        "summary": "Phase-2 Future Varsity standalone LMS catalog, CO/PO syllabus, session & vault federation feed",
+        "tags": [
+          "Phase-2 LMS Bridge"
+        ]
+      }
+    },
+    "/api/v1/sessions/{sessionId}/unlock": {
+      "post": {
+        "summary": "Unlock lecture via Free Pass (with <10s Failed-Start Guard), ₹0 Duty Waiver, or Paid UPI/Pack",
+        "tags": [
+          "Pass Wallet v1"
+        ]
+      }
+    },
+    "/api/v1/telemetry/watch": {
+      "post": {
+        "summary": "Ingest 5-second non-overlapping watch bitmask bins, playback rate & checkpoints",
+        "tags": [
+          "Attendance v1"
+        ]
+      }
+    },
+    "/api/v1/coord/whatsapp-sub": {
+      "post": {
+        "summary": "Execute 90-second Zero-Call WhatsApp Faculty Leave -> Qualified Substitute handover",
+        "tags": [
+          "Coordination v1"
+        ]
+      }
+    },
+    "/api/v1/coord/batch-duty": {
+      "post": {
+        "summary": "1-Click Sports Tournament / NAEMD Event Batch Duty approval & ₹0 Catch-Up Playlist",
+        "tags": [
+          "Coordination v1"
+        ]
+      }
+    },
+    "/api/v1/erp/roster-sync": {
+      "post": {
+        "summary": "Bi-directional ERP / CSV student roster, DEB-ID & duty leave sync",
+        "tags": [
+          "ERP Integration v1"
+        ]
+      }
+    },
+    "/api/v1/erp/attendance-ledger/{sessionId}": {
+      "get": {
+        "summary": "Export unified 4-register attendance + raw 5s bitmask + 0% Never Opened list",
+        "tags": [
+          "ERP Integration v1"
+        ]
+      }
+    },
+    "/api/v1/erp/webhooks/dispatch": {
+      "post": {
+        "summary": "Dispatch HMAC-SHA256 signed event webhook to connected ERP / LMS / Finance systems",
+        "tags": [
+          "ERP Integration v1"
+        ]
+      }
+    },
+    "/api/v1/system/plugins/{pluginId}/toggle": {
+      "post": {
+        "summary": "Hot-enable or disable modular expansion packs without downtime",
+        "tags": [
+          "Extensibility Kernel"
+        ]
+      }
+    },
+    "/api/v1/system/upgrade": {
+      "post": {
+        "summary": "Run zero-downtime schema migration & bump platform/plugin versions",
+        "tags": [
+          "Extensibility Kernel"
+        ]
+      }
+    },
+    "/api/v2/capabilities": {
+      "get": {
+        "summary": "Next-generation v2 capability discovery, Phase-2 LMS Bridge & AI Model Router manifest",
+        "tags": [
+          "Next-Gen v2"
+        ]
+      }
+    },
+    "/api/v1/extensions/dubbing/status": {
+      "get": {
+        "summary": "[Active Extension 1.0.0] Multilingual 12-Language Indic & Arabic AI Voice Pack",
+        "tags": [
+          "Hot-Plugged Extensions"
+        ]
+      }
+    },
+    "/api/v1/extensions/skills/status": {
+      "get": {
+        "summary": "[Active Extension 1.0.0] AI Industry Employability Skill-Graph Tagger",
+        "tags": [
+          "Hot-Plugged Extensions"
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,1672 @@
+<!DOCTYPE html>
+<html lang="en" style="color-scheme: light;">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Future Varsity — Animated Smart Classroom Hardware &amp; Streaming Explainer</title>
+  <meta
+    name="description"
+    content="Daylight white & colorful animated explainer video with voiceover, English & Hindi subtitles, and Play/Pause showing Future Varsity's 4-stage classroom hardware, single-cable PoE+, 25-room GPU server, auto-failover, and student streaming flow."
+  />
+  <meta property="og:type" content="video.other" />
+  <meta property="og:title" content="Future Varsity — Smart Classroom Hardware & Streaming Animated Explainer" />
+  <meta
+    property="og:description"
+    content="Watch the 4-stage animated flow with voiceover & subtitles: Zero-touch classroom capture, single Cat6 PoE+, 25-room GPU server, 1.4s auto-failover & student streaming."
+  />
+  <meta property="og:image" content="https://balkishansharma.github.io/future-varsity-live/assets/og-explainer-preview.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <style>
+    :root {
+      color-scheme: light;
+      --bg-page: #f4f7fc;
+      --bg-surface: #ffffff;
+      --bg-subtle: #f1f5fb;
+      --ink-primary: #0f172a;
+      --ink-secondary: #475569;
+      --ink-muted: #64748b;
+      --line-soft: #e2e8f0;
+      --line-strong: #cbd5e1;
+
+      --blue-600: #2563eb;
+      --blue-700: #1d4ed8;
+      --blue-50: #eff6ff;
+      --blue-100: #dbeafe;
+
+      --emerald-600: #059669;
+      --emerald-700: #047857;
+      --emerald-50: #ecfdf5;
+      --emerald-100: #d1fae5;
+
+      --teal-600: #0891b2;
+      --teal-50: #ecfeff;
+      --teal-100: #cffafe;
+
+      --amber-600: #d97706;
+      --amber-50: #fffbeb;
+      --amber-100: #fef3c7;
+
+      --rose-600: #e11d48;
+      --rose-50: #fff1f2;
+      --rose-100: #ffe4e6;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body {
+      background: var(--bg-page);
+      color: var(--ink-primary);
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      font-size: 14px;
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+    .mono { font-family: 'JetBrains Mono', ui-monospace, monospace; font-variant-numeric: tabular-nums; }
+
+    /* Top Header */
+    .topbar {
+      background: #ffffff;
+      border-bottom: 1px solid var(--line-soft);
+      padding: 12px 24px;
+      position: sticky;
+      top: 0;
+      z-index: 40;
+    }
+    .topbar-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 11px;
+      text-decoration: none;
+      color: inherit;
+    }
+    .crest {
+      width: 38px;
+      height: 38px;
+      border-radius: 10px;
+      background: var(--blue-600);
+      color: #ffffff;
+      font-weight: 800;
+      font-size: 15px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 4px 12px rgba(37, 99, 235, 0.25);
+      flex-shrink: 0;
+    }
+    .brand-title { font-weight: 700; font-size: 15.5px; letter-spacing: -0.02em; }
+    .brand-sub { font-size: 11.5px; font-weight: 600; color: var(--blue-600); }
+
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 24px 20px 64px;
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+    }
+
+    .hero-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+    .hero-head h1 {
+      font-size: clamp(21px, 3vw, 28px);
+      font-weight: 800;
+      letter-spacing: -0.025em;
+      line-height: 1.2;
+      color: var(--ink-primary);
+    }
+    .hero-head p {
+      color: var(--ink-secondary);
+      margin-top: 5px;
+      max-width: 760px;
+      font-size: 14px;
+    }
+
+    /* Buttons & Badges */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      padding: 8px 14px;
+      border-radius: 9px;
+      border: 1px solid var(--line-strong);
+      background: #ffffff;
+      color: var(--ink-primary);
+      font-weight: 600;
+      font-size: 13px;
+      cursor: pointer;
+      text-decoration: none;
+      transition: all 0.15s ease;
+      font-family: inherit;
+      white-space: nowrap;
+    }
+    .btn:hover { background: var(--bg-subtle); border-color: var(--blue-600); color: var(--blue-700); }
+    .btn-primary { background: var(--blue-600); border-color: var(--blue-600); color: #ffffff; }
+    .btn-primary:hover { background: var(--blue-700); border-color: var(--blue-700); color: #ffffff; }
+    .btn-emerald { background: var(--emerald-600); border-color: var(--emerald-600); color: #ffffff; }
+    .btn-emerald:hover { background: var(--emerald-700); border-color: var(--emerald-700); color: #ffffff; }
+    .btn-sm { padding: 6px 11px; font-size: 12px; }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 11.5px;
+      font-weight: 700;
+    }
+    .b-blue { background: var(--blue-50); color: var(--blue-700); border: 1px solid var(--blue-100); }
+    .b-emerald { background: var(--emerald-50); color: var(--emerald-700); border: 1px solid var(--emerald-100); }
+    .b-amber { background: var(--amber-50); color: var(--amber-600); border: 1px solid var(--amber-100); }
+    .b-teal { background: var(--teal-50); color: var(--teal-600); border: 1px solid var(--teal-100); }
+    .b-rose { background: var(--rose-50); color: var(--rose-600); border: 1px solid var(--rose-100); }
+
+    /* Animated Video Player Shell */
+    .player-card {
+      background: #ffffff;
+      border: 1px solid var(--line-soft);
+      border-radius: 18px;
+      overflow: hidden;
+      box-shadow: 0 10px 30px -6px rgba(15, 23, 42, 0.08), 0 2px 6px rgba(37, 99, 235, 0.05);
+    }
+    .stage-wrap {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      background: #f8fbff;
+      cursor: pointer;
+      overflow: hidden;
+      user-select: none;
+    }
+    #anim-canvas {
+      width: 100%;
+      height: 100%;
+      display: block;
+    }
+
+    /* Big Center Play Overlay before start / when paused */
+    .big-play-overlay {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: rgba(244, 247, 252, 0.32);
+      backdrop-filter: blur(1.5px);
+      transition: opacity 0.2s ease;
+    }
+    .big-play-overlay.hidden {
+      opacity: 0;
+      pointer-events: none;
+    }
+    .big-play-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      padding: 14px 26px;
+      border-radius: 999px;
+      border: 2px solid #ffffff;
+      background: var(--blue-600);
+      color: #ffffff;
+      font-weight: 700;
+      font-size: 15.5px;
+      box-shadow: 0 12px 32px rgba(37, 99, 235, 0.38);
+      cursor: pointer;
+      font-family: inherit;
+      transition: transform 0.15s ease, background 0.15s ease;
+    }
+    .big-play-btn:hover {
+      transform: scale(1.04);
+      background: var(--blue-700);
+    }
+
+    /* Live Subtitle Overlay inside Daylight Stage */
+    .subtitle-dock {
+      position: absolute;
+      left: 50%;
+      bottom: 14px;
+      transform: translateX(-50%);
+      width: min(92%, 940px);
+      background: rgba(255, 255, 255, 0.96);
+      border: 1.5px solid var(--blue-100);
+      box-shadow: 0 6px 20px rgba(15, 23, 42, 0.10);
+      border-radius: 12px;
+      padding: 9px 15px;
+      text-align: center;
+      pointer-events: none;
+      transition: opacity 0.15s ease;
+    }
+    .subtitle-dock.off { opacity: 0; }
+    .sub-en {
+      font-weight: 700;
+      font-size: clamp(12px, 1.55vw, 15.5px);
+      color: var(--ink-primary);
+      line-height: 1.38;
+    }
+    .sub-hi {
+      font-weight: 600;
+      font-size: clamp(11.5px, 1.4vw, 14px);
+      color: var(--blue-700);
+      margin-top: 3px;
+      line-height: 1.4;
+    }
+
+    /* Transport Controls */
+    .controls-bar {
+      background: #ffffff;
+      border-top: 1px solid var(--line-soft);
+      padding: 12px 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .scrub-row {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .scrubber {
+      flex: 1;
+      height: 7px;
+      accent-color: var(--blue-600);
+      cursor: pointer;
+    }
+    .transport-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .transport-left, .transport-right {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    /* Chapter Strip */
+    .chapter-strip {
+      background: var(--bg-subtle);
+      border-top: 1px solid var(--line-soft);
+      padding: 10px 16px;
+      display: grid;
+      grid-template-columns: repeat(6, minmax(0, 1fr));
+      gap: 8px;
+    }
+    @media (max-width: 960px) {
+      .chapter-strip {
+        display: flex;
+        overflow-x: auto;
+      }
+      .chap-btn { min-width: 165px; }
+    }
+    .chap-btn {
+      background: #ffffff;
+      border: 1px solid var(--line-soft);
+      border-top: 3px solid var(--line-strong);
+      border-radius: 10px;
+      padding: 8px 10px;
+      text-align: left;
+      cursor: pointer;
+      font-family: inherit;
+      transition: all 0.14s ease;
+    }
+    .chap-btn:hover { border-color: var(--blue-600); }
+    .chap-btn.active {
+      background: var(--blue-50);
+      border-color: var(--blue-600);
+      border-top-width: 3px;
+    }
+    .chap-num { font-size: 10.5px; font-weight: 700; color: var(--ink-muted); text-transform: uppercase; }
+    .chap-name { font-size: 12px; font-weight: 700; color: var(--ink-primary); margin-top: 2px; line-height: 1.25; }
+
+    /* 4-Stage Visual Flow Cards */
+    .surface {
+      background: #ffffff;
+      border: 1px solid var(--line-soft);
+      border-radius: 16px;
+      padding: 22px;
+      box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04), 0 4px 12px rgba(37, 99, 235, 0.03);
+    }
+    .stage-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 14px;
+      margin-top: 14px;
+    }
+    @media (max-width: 980px) { .stage-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (max-width: 600px) { .stage-grid { grid-template-columns: 1fr; } }
+
+    .flow-card {
+      background: #ffffff;
+      border: 1px solid var(--line-soft);
+      border-top: 4px solid var(--blue-600);
+      border-radius: 14px;
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      cursor: pointer;
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+    }
+    .flow-card:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 20px rgba(15, 23, 42, 0.06);
+    }
+    .flow-card h3 { font-size: 15px; font-weight: 700; }
+    .flow-card ul { padding-left: 17px; color: var(--ink-secondary); font-size: 12.5px; display: flex; flex-direction: column; gap: 5px; }
+
+    /* Posters & Hardware Table */
+    .cols-2 {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 18px;
+    }
+    @media (max-width: 860px) { .cols-2 { grid-template-columns: 1fr; } }
+    .poster-frame {
+      border: 1px solid var(--line-soft);
+      border-radius: 12px;
+      overflow: hidden;
+      background: #ffffff;
+    }
+    .poster-frame img { width: 100%; height: auto; display: block; }
+    .poster-cap { padding: 10px 14px; font-size: 12.5px; font-weight: 600; color: var(--ink-secondary); border-top: 1px solid var(--line-soft); display: flex; justify-content: space-between; align-items: center; }
+
+    .table-scroll { width: 100%; overflow-x: auto; }
+    table { width: 100%; border-collapse: collapse; font-size: 13px; }
+    th {
+      text-align: left;
+      padding: 10px 14px;
+      background: var(--bg-subtle);
+      color: var(--ink-secondary);
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      border-bottom: 1px solid var(--line-soft);
+    }
+    td { padding: 11px 14px; border-bottom: 1px solid var(--line-soft); vertical-align: top; }
+    tr:last-child td { border-bottom: none; }
+
+    .cta-banner {
+      background: linear-gradient(135deg, #eff6ff 0%, #ecfdf5 100%);
+      border: 1.5px solid var(--blue-100);
+      border-radius: 16px;
+      padding: 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+      flex-wrap: wrap;
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a href="../" class="brand">
+        <div class="crest">FV</div>
+        <div>
+          <div class="brand-title">Future Varsity</div>
+          <div class="brand-sub">Smart Classroom Hardware &amp; Streaming Explainer</div>
+        </div>
+      </a>
+
+      <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;">
+        <span class="badge b-emerald">● Daylight Animated Explainer</span>
+        <a href="../studio/" class="btn btn-emerald btn-sm" id="link-open-trial-top">
+          Open Full 6-Screen Studio Trial →
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero-head">
+      <div>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:8px;">
+          <span class="badge b-blue">4-Stage Classroom Architecture</span>
+          <span class="badge b-amber">Single-Cable Cat6 PoE+</span>
+          <span class="badge b-teal">1 GPU Server = 25 Rooms</span>
+          <span class="badge b-rose">1.4s Auto-Failover</span>
+        </div>
+        <h1>Smart Classroom Hardware, PoE+, GPU Server &amp; Streaming Flow</h1>
+        <p>
+          Press <strong>Play</strong> below for the complete daylight animated walkthrough with studio voiceover and English/Hindi subtitles—showing how a single Cat6 cable per device powers all 5 pilot classrooms and streams live + on-demand lectures with zero classroom PCs.
+        </p>
+      </div>
+    </section>
+
+    <!-- ANIMATED VIDEO PLAYER -->
+    <section class="player-card" id="player-shell">
+      <div class="stage-wrap" id="stage-click-area" title="Click to Play or Pause">
+        <canvas id="anim-canvas" width="1280" height="720"></canvas>
+
+        <div class="big-play-overlay" id="big-play-overlay">
+          <button class="big-play-btn" id="btn-big-play" type="button">
+            <span>▶</span>
+            <span id="big-play-label">Play Animated Explainer (Voiceover + Subtitles)</span>
+          </button>
+        </div>
+
+        <div class="subtitle-dock" id="subtitle-dock">
+          <div class="sub-en" id="sub-en-text">
+            Welcome to Future Varsity's Smart Classroom Studio. Press Play for spoken voiceover &amp; live subtitles.
+          </div>
+          <div class="sub-hi" id="sub-hi-text" style="display:none;"></div>
+        </div>
+      </div>
+
+      <audio id="vo-audio" preload="auto" src="./voiceover.mp3"></audio>
+
+      <div class="controls-bar">
+        <div class="scrub-row">
+          <span class="mono" style="font-size:12px;font-weight:600;color:var(--ink-secondary);min-width:44px;" id="time-cur">00:00</span>
+          <input
+            type="range"
+            id="timeline-range"
+            class="scrubber"
+            min="0"
+            max="169.639"
+            step="0.05"
+            value="0"
+            aria-label="Seek explainer timeline"
+          />
+          <span class="mono" style="font-size:12px;font-weight:600;color:var(--ink-muted);min-width:44px;" id="time-tot">02:50</span>
+        </div>
+
+        <div class="transport-row">
+          <div class="transport-left">
+            <button class="btn btn-primary btn-sm" id="btn-play-pause" type="button">
+              ▶ Play
+            </button>
+            <button class="btn btn-sm" id="btn-restart" type="button" title="Restart from 00:00">
+              ↺ Restart
+            </button>
+            <button class="btn btn-sm" id="btn-mute" type="button">
+              🔊 Voice ON
+            </button>
+            <select class="btn btn-sm" id="sel-speed" aria-label="Playback speed">
+              <option value="1">1.0× Speed</option>
+              <option value="1.15">1.15× Speed</option>
+              <option value="1.25">1.25× Speed</option>
+              <option value="1.5">1.5× Speed</option>
+            </select>
+          </div>
+
+          <div class="transport-right">
+            <button class="btn btn-sm" id="btn-cc-mode" type="button" style="border-color:var(--blue-600);color:var(--blue-700);">
+              CC: English
+            </button>
+            <button class="btn btn-sm" id="btn-fullscreen" type="button">
+              ⛶ Fullscreen
+            </button>
+            <a class="btn btn-sm" href="./Future_Varsity_Explainer.mp4" download="Future_Varsity_Smart_Classroom_Explainer.mp4">
+              ⬇ Download MP4
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="chapter-strip" id="chapter-strip"></div>
+    </section>
+
+    <!-- 4-STAGE VISUAL SUMMARY -->
+    <section class="surface">
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;">
+        <div>
+          <h2 style="font-size:19px;font-weight:800;">Complete 4-Stage Classroom-to-Student Flow (Click Any Stage to Jump Video)</h2>
+          <p style="font-size:13px;color:var(--ink-secondary);margin-top:2px;">
+            Zero desktop PCs inside classrooms · Zero monthly Cloud AI subscription · Scales from 5 pilot rooms to 25 rooms on the same GPU server.
+          </p>
+        </div>
+        <span class="badge b-emerald mono">5-Room Pilot + 25-Room Server: ₹5.37 Lakhs</span>
+      </div>
+
+      <div class="stage-grid">
+        <div class="flow-card" style="border-top-color:#2563eb;" onclick="seekToScene(0)">
+          <span class="badge b-blue" style="align-self:flex-start;">Stage 1 · Classroom</span>
+          <h3>Zero-Touch Capture</h3>
+          <ul>
+            <li><strong>5.8 ft Eye-Level 4K Sony STARVIS-2 Cam</strong> (human Row-3 angle, never ceiling CCTV) + <strong>256 GB SD</strong>.</li>
+            <li><strong>48 kHz Magnetic Collar Mic</strong> (Ch-1) + <strong>Ceiling Backup Mic</strong> (Ch-2).</li>
+            <li><strong>1080p60 Glare-Free Smartboard</strong> RTSP / PoE HDMI Loop-Out.</li>
+          </ul>
+        </div>
+
+        <div class="flow-card" style="border-top-color:#d97706;" onclick="seekToScene(1)">
+          <span class="badge b-amber" style="align-self:flex-start;">Stage 2 · Single Cat6 PoE+</span>
+          <h3>Power + Video in 1 Cable</h3>
+          <ul>
+            <li><strong>1 Pure-Copper Cat6 Cable</strong> carries 48V PoE+ power + 4K H.265 video &amp; dual audio.</li>
+            <li><strong>Managed Gigabit PoE+ Switches</strong> on isolated <strong>VLAN 40</strong>.</li>
+            <li><strong>2 kVA Online Sinewave UPS (0 ms)</strong> bridges power &amp; DG switchovers.</li>
+          </ul>
+        </div>
+
+        <div class="flow-card" style="border-top-color:#0891b2;" onclick="seekToScene(2)">
+          <span class="badge b-teal" style="align-self:flex-start;">Stage 3 · GPU Server + Failover</span>
+          <h3>1 Server = Up to 25 Rooms</h3>
+          <ul>
+            <li><strong>NVIDIA RTX 4060 Ti (16 GB VRAM)</strong> · ₹0/month Cloud AI fees.</li>
+            <li><strong>−28 dB Split-AC Noise Removal</strong>, EN/HI captions &amp; clickable board OCR.</li>
+            <li><strong>1.4s Mic Failover</strong>, <strong>256 GB SD ANR Stitch</strong> &amp; <strong>17s SNMP Reboot</strong>.</li>
+          </ul>
+        </div>
+
+        <div class="flow-card" style="border-top-color:#059669;" onclick="seekToScene(4)">
+          <span class="badge b-emerald" style="align-self:flex-start;">Stage 4 · Student Delivery</span>
+          <h3>Live, Replay &amp; 403 Vault</h3>
+          <ul>
+            <li><strong>&lt;0.5s WebRTC Live</strong> for Online University (<code>DEB-ID</code>) + <strong>360p–4K HLS</strong>.</li>
+            <li><strong>10s Connection Guard Passes</strong>, ₹0 Sports Waivers &amp; 5s ERP Bitmask.</li>
+            <li><strong>View-Only HTML5 Canvas Reading Room</strong> with Layer-7 Super Admin 403 lock.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- INSIDE 1 CLASSROOM TABLE + ILLUSTRATED HANDOVER POSTERS -->
+    <section class="surface">
+      <h2 style="font-size:19px;font-weight:800;margin-bottom:4px;">Inside 1 Classroom — Exact Hardware Placement &amp; Illustrated Team Posters</h2>
+      <p style="font-size:13px;color:var(--ink-secondary);margin-bottom:16px;">
+        Ready-to-print visual handover diagrams for your Academic Office, Campus Electrician, and IT Network Team:
+      </p>
+
+      <div class="cols-2" style="margin-bottom:20px;">
+        <div class="poster-frame">
+          <a href="../assets/01_Future_Varsity_4_Stage_Streaming_Flow.jpg" target="_blank" rel="noreferrer">
+            <img src="../assets/01_Future_Varsity_4_Stage_Streaming_Flow.jpg" alt="Future Varsity 4-Stage Smart Classroom Hardware and Streaming Flow Poster" loading="lazy" />
+          </a>
+          <div class="poster-cap">
+            <span>Poster 1 · 4-Stage Hardware &amp; Streaming Flow</span>
+            <a href="../assets/01_Future_Varsity_4_Stage_Streaming_Flow.jpg" target="_blank" rel="noreferrer" class="btn btn-sm">Open Full Size</a>
+          </div>
+        </div>
+
+        <div class="poster-frame">
+          <a href="../assets/02_Inside_1_Classroom_Hardware_Placement.jpg" target="_blank" rel="noreferrer">
+            <img src="../assets/02_Inside_1_Classroom_Hardware_Placement.jpg" alt="Inside 1 Future Varsity Classroom Hardware Placement Poster" loading="lazy" />
+          </a>
+          <div class="poster-cap">
+            <span>Poster 2 · Inside 1 Classroom Exact Mounting Map</span>
+            <a href="../assets/02_Inside_1_Classroom_Hardware_Placement.jpg" target="_blank" rel="noreferrer" class="btn btn-sm">Open Full Size</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="table-scroll">
+        <table>
+          <thead>
+            <tr>
+              <th>#</th>
+              <th>Classroom Equipment</th>
+              <th>Exact Role (Plain English)</th>
+              <th>Single-Cable Connection</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><span class="badge b-emerald">①</span></td>
+              <td><strong>Ceiling Backup Condenser Mic</strong></td>
+              <td>Safety net: takes over automatically in <strong>1.4 seconds</strong> if the wireless collar mic is forgotten or uncharged.</td>
+              <td>Channel-2 stereo feed into 4K PoE Camera</td>
+            </tr>
+            <tr>
+              <td><span class="badge b-blue">②</span></td>
+              <td><strong>Smartboard RTSP / PoE HDMI Encoder</strong></td>
+              <td>Streams 100% sharp 1080p60 slides &amp; board formulas with zero camera glare while the classroom projector works normally.</td>
+              <td><strong>1 Cat6 cable</strong> to Managed PoE+ Switch (<code>VLAN 40</code>)</td>
+            </tr>
+            <tr>
+              <td><span class="badge b-emerald">③</span></td>
+              <td><strong>48 kHz Dual Magnetic Wireless Mic</strong></td>
+              <td>Button-sized collar clip stays crisp even when the professor turns toward the whiteboard; charges 24/7 on the podium dock.</td>
+              <td>Receiver plugs into 4K Camera <code>Line-In</code> (Ch-1)</td>
+            </tr>
+            <tr>
+              <td><span class="badge b-teal">④</span></td>
+              <td><strong>43&quot; Front-Row Hybrid Cohort Display</strong></td>
+              <td>Lets faculty in Hybrid Studio <code>RM-204</code> see remote Online University (<code>DEB-ID</code>) students raising hands live.</td>
+              <td>Tilted floor stand facing podium + LAN</td>
+            </tr>
+            <tr>
+              <td><span class="badge b-blue">⑤</span></td>
+              <td><strong>Row-3 Eye-Level 4K STARVIS-2 PoE Cam</strong></td>
+              <td>Mounted at <strong>5.8 ft human eye-level</strong> with internal <strong>256 GB Endurance MicroSD</strong> for zero-loss offline backfill.</td>
+              <td><strong>1 Cat6 cable</strong> (48V Power + Live 4K Video + Dual Audio)</td>
+            </tr>
+            <tr>
+              <td><span class="badge b-amber">⑥</span></td>
+              <td><strong>Managed Gigabit PoE+ Switch &amp; 2 kVA UPS</strong></td>
+              <td>Powers all room kits centrally with <strong>0 ms battery transfer</strong> and remote SNMP PoE port self-healing.</td>
+              <td>1 Gbps trunk to shared 25-Room RTX 4060 Ti Server</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- CTA TO LIVE LINK 2 -->
+    <section class="cta-banner">
+      <div>
+        <span class="badge b-emerald" style="margin-bottom:6px;">Live Link 2 · Zero Login · 100% Interactive</span>
+        <h2 style="font-size:21px;font-weight:800;">Try the Full 6-Screen Future Varsity Daylight Studio Right Now</h2>
+        <p style="color:var(--ink-secondary);margin-top:4px;max-width:680px;">
+          Test Dual-Stream Classroom &amp; Passes (with 10s connection guard), Zero-Download Reading Room with Super Admin HTTP 403 Gate, 19s WhatsApp Faculty Cover, Academic Records, 7-Layer RBAC + LMS Bridge, and 5-Room NOC resilience drills.
+        </p>
+      </div>
+      <a href="../studio/" class="btn btn-primary" style="padding:12px 22px;font-size:14.5px;" id="link-open-trial-bottom">
+        Launch Full Working Studio Trial →
+      </a>
+    </section>
+  </main>
+
+  <script>
+    const MANIFEST = {
+      totalDuration: 169.639,
+      scenes: [
+        {
+          id: 1,
+          shortLabel: "1. Classroom HW",
+          stage: "STAGE 1 · CLASSROOM CAPTURE",
+          title: "Inside 1 Classroom — Zero Touch for Faculty",
+          color: "#2563eb",
+          start: 0.0,
+          end: 31.632,
+          cues: [
+            {
+              start: 0.0,
+              end: 17.976,
+              en: "Welcome to Future Varsity's Smart Classroom Studio. At 9:59 AM, faculty simply clip on a 48 kHz wireless collar mic and teach normally—zero login, zero classroom PCs.",
+              hi: "Future Varsity स्मार्ट क्लासरूम स्टूडियो में स्वागत है। प्रोफेसर बस 48 kHz वायरलेस कॉलर माइक लगाते हैं और पढ़ाना शुरू करते हैं—बिना किसी लॉगिन या क्लासरूम PC के।"
+            },
+            {
+              start: 17.976,
+              end: 31.632,
+              en: "A 4K Sony STARVIS-2 camera at 5.8 ft human eye-level captures natural eye contact, while the Smartboard streams glare-free 1080p60 slides and equations.",
+              hi: "5.8 फीट आई-लेवल पर लगा 4K Sony STARVIS-2 कैमरा स्वाभाविक आई-कॉन्टैक्ट लेता है, और स्मार्टबोर्ड बिना चमक 1080p60 स्लाइड्स व फॉर्मूले स्ट्रीम करता है।"
+            }
+          ]
+        },
+        {
+          id: 2,
+          shortLabel: "2. Single Cat6 PoE+",
+          stage: "STAGE 2 · SINGLE-CABLE PoE+ BACKBONE",
+          title: "Power + 4K Video + Dual Audio in 1 Cat6 Cable",
+          color: "#d97706",
+          start: 31.632,
+          end: 54.888,
+          cues: [
+            {
+              start: 31.632,
+              end: 42.6,
+              en: "Every classroom connects via 1 single pure-copper Cat6 PoE+ cable carrying BOTH 48V power and live 4K video + dual audio on isolated VLAN 40.",
+              hi: "हर क्लासरूम केवल 1 Cat6 PoE+ केबल से जुड़ता है, जिसमें बिजली और लाइव 4K वीडियो व ऑडियो एक साथ सुरक्षित VLAN 40 पर चलते हैं।"
+            },
+            {
+              start: 42.6,
+              end: 54.888,
+              en: "Managed Gigabit PoE+ Switches and a 0 ms 2 kVA Online Sinewave UPS eliminate classroom wall bricks and keep cameras live through DG power switchovers.",
+              hi: "मैनेज्ड PoE+ स्विच और 0 ms 2 kVA ऑनलाइन UPS के कारण दीवार के अडैप्टर नहीं लगते और बिजली कटौती में भी रिकॉर्डिंग कभी नहीं रुकती।"
+            }
+          ]
+        },
+        {
+          id: 3,
+          shortLabel: "3. 25-Room GPU Server",
+          stage: "STAGE 3 · SHARED 25-ROOM GPU SERVER",
+          title: "Local RTX 4060 Ti 16GB AI Processing · ₹0 Monthly Cloud Fee",
+          color: "#0891b2",
+          start: 54.888,
+          end: 88.464,
+          cues: [
+            {
+              start: 54.888,
+              end: 68.712,
+              en: "1 shared Campus Server with NVIDIA RTX 4060 Ti (16 GB VRAM) powers up to 25 rooms simultaneously with ₹0/month Cloud AI subscription fees.",
+              hi: "NVIDIA RTX 4060 Ti (16 GB VRAM) वाला केवल 1 कैंपस GPU सर्वर ₹0 मासिक क्लाउड शुल्क में एक साथ 25 क्लासरूम चलाता है।"
+            },
+            {
+              start: 68.712,
+              end: 88.464,
+              en: "FFmpeg frame-locks both streams (<10 ms), strips −28 dB AC hum, builds EN/HI captions & clickable board OCR, and locks PDFs behind Layer-7 Super Admin.",
+              hi: "यह दोनों वीडियो स्ट्रीम सिंक करता है, AC का शोर (−28 dB) हटाता है, EN/HI सबटाइटल व क्लिकेबल बोर्ड फॉर्मूले बनाता है और PDF को Super Admin वॉल्ट में सुरक्षित रखता है।"
+            }
+          ]
+        },
+        {
+          id: 4,
+          shortLabel: "4. Auto-Failover",
+          stage: "SELF-HEALING NOC · TRIPLE AUTO-FAILOVER",
+          title: "1.4s Mic Backup · 256GB SD ANR Stitch · 17s SNMP PoE Reboot",
+          color: "#e11d48",
+          start: 88.464,
+          end: 122.16,
+          cues: [
+            {
+              start: 88.464,
+              end: 103.416,
+              en: "Triple Auto-Failover: (1) Muted or uncharged wireless mic? Overhead ceiling condenser mic takes over automatically in 1.4 seconds—zero mute classes.",
+              hi: "ट्रिपल ऑटो-फेलओवर: (1) वायरलेस माइक बंद होने पर छत का बैकअप माइक 1.4 सेकंड में अपने आप चालू हो जाता है—कोई भी क्लास म्यूट नहीं होती।"
+            },
+            {
+              start: 103.416,
+              end: 122.16,
+              en: "(2) LAN drop? 256 GB camera SD card records locally & auto-stitches 100% of frames (ANR). (3) Frozen camera? SNMP cycles the PoE port in 17 seconds.",
+              hi: "(2) LAN कटने पर कैमरे का 256 GB SD कार्ड रिकॉर्ड कर अपने आप सर्वर पर जोड़ देता है, और (3) SNMP किसी भी पोर्ट को 17 सेकंड में रीबूट कर देता है।"
+            }
+          ]
+        },
+        {
+          id: 5,
+          shortLabel: "5. Student Streaming",
+          stage: "STAGE 4 · STUDENT & UNIVERSITY DELIVERY",
+          title: "Live WebRTC, Adaptive HLS, Fair Passes & Zero-Download Vault",
+          color: "#059669",
+          start: 122.16,
+          end: 152.088,
+          cues: [
+            {
+              start: 122.16,
+              end: 137.904,
+              en: "Stage 4 Student Streaming: <0.5s 2-way WebRTC for Online University cohorts, Adaptive HLS (360p–4K), and 18 MB/hr spoken Audio Briefs on any phone.",
+              hi: "स्टेज 4 स्टूडेंट स्ट्रीमिंग: ऑनलाइन यूनिवर्सिटी हेतु <0.5s लाइव WebRTC, किसी भी फोन पर 360p–4K HLS रिप्ले और 18 MB/hr ऑडियो ब्रीफ।"
+            },
+            {
+              start: 137.904,
+              end: 152.088,
+              en: "Fair Make-Up Passes (10s connection guard + ₹0 Sports Duty waivers), 5s deduplicated ERP attendance bitmasks, and Zero-Download Canvas Reading Room.",
+              hi: "10-सेकंड सुरक्षा वाले मेक-अप पास, ₹0 स्पोर्ट्स ड्यूटी छूट, 5-सेकंड अटेंडेंस बिटमास्क और बिना डाउनलोड वाटरमार्क रीडिंग रूम।"
+            }
+          ]
+        },
+        {
+          id: 6,
+          shortLabel: "6. ₹5.37L Pilot",
+          stage: "END-TO-END READY · 5-ROOM PILOT TO 25 ROOMS",
+          title: "₹5.37L One-Time Outlay · Zero New Server Needed Up to 25 Rooms",
+          color: "#2563eb",
+          start: 152.088,
+          end: 169.639,
+          cues: [
+            {
+              start: 152.088,
+              end: 169.639,
+              en: "Complete 5-Room Pilot + 25-Room GPU Server at ₹5.37 Lakhs one-time. Tap 'Open Full 6-Screen Studio Trial' below to test every screen live!",
+              hi: "₹5.37 लाख एकमुश्त बजट में सभी 5 पायलट क्लासरूम + 25-रूम GPU सर्वर तैयार है। नीचे क्लिक कर सभी 6 स्क्रीन लाइव चलाएं!"
+            }
+          ]
+        }
+      ]
+    };
+
+    const audio = document.getElementById('vo-audio');
+    const canvas = document.getElementById('anim-canvas');
+    const ctx = canvas.getContext('2d');
+    const playPauseBtn = document.getElementById('btn-play-pause');
+    const bigPlayOverlay = document.getElementById('big-play-overlay');
+    const bigPlayLabel = document.getElementById('big-play-label');
+    const scrubber = document.getElementById('timeline-range');
+    const timeCurEl = document.getElementById('time-cur');
+    const timeTotEl = document.getElementById('time-tot');
+    const subDock = document.getElementById('subtitle-dock');
+    const subEnEl = document.getElementById('sub-en-text');
+    const subHiEl = document.getElementById('sub-hi-text');
+    const ccBtn = document.getElementById('btn-cc-mode');
+    const muteBtn = document.getElementById('btn-mute');
+    const speedSel = document.getElementById('sel-speed');
+    const chapterStrip = document.getElementById('chapter-strip');
+
+    // CC modes: 'en' | 'hi' | 'both' | 'off'
+    const CC_MODES = ['en', 'hi', 'both', 'off'];
+    const CC_LABELS = { en: 'CC: English', hi: 'CC: हिन्दी', both: 'CC: EN + हिन्दी', off: 'CC: Off' };
+    let ccModeIdx = 0;
+
+    // Fallback synthetic timer if audio file cannot play
+    let fallbackPlaying = false;
+    let fallbackSec = 0;
+    let lastRafTs = performance.now();
+
+    function fmtSec(s) {
+      const m = Math.floor(s / 60);
+      const sec = Math.floor(s % 60);
+      return String(m).padStart(2, '0') + ':' + String(sec).padStart(2, '0');
+    }
+    timeTotEl.textContent = fmtSec(MANIFEST.totalDuration);
+
+    // Build Chapter Buttons
+    chapterStrip.innerHTML = MANIFEST.scenes.map((sc, idx) => `
+      <button type="button" class="chap-btn ${idx === 0 ? 'active' : ''}" id="chap-btn-${idx}" style="border-top-color:${sc.color};" onclick="seekToScene(${idx})">
+        <div class="chap-num mono">${fmtSec(sc.start)}</div>
+        <div class="chap-name">${sc.shortLabel}</div>
+      </button>
+    `).join('');
+
+    function getCurrentTime() {
+      if (!isNaN(audio.duration) && audio.duration > 0) {
+        return audio.currentTime;
+      }
+      return fallbackSec;
+    }
+
+    function isPlaying() {
+      return (!audio.paused && !audio.ended) || fallbackPlaying;
+    }
+
+    function togglePlay() {
+      if (isPlaying()) {
+        audio.pause();
+        fallbackPlaying = false;
+      } else {
+        if (getCurrentTime() >= MANIFEST.totalDuration - 0.3) {
+          audio.currentTime = 0;
+          fallbackSec = 0;
+        }
+        const p = audio.play();
+        if (p && typeof p.catch === 'function') {
+          p.catch(() => {
+            fallbackPlaying = true;
+          });
+        }
+      }
+      syncButtons();
+    }
+
+    window.seekToScene = function(idx) {
+      const sc = MANIFEST.scenes[idx] || MANIFEST.scenes[0];
+      try { audio.currentTime = sc.start; } catch (_) {}
+      fallbackSec = sc.start;
+      if (!isPlaying()) togglePlay();
+      syncButtons();
+    };
+
+    function syncButtons() {
+      const playing = isPlaying();
+      playPauseBtn.textContent = playing ? '⏸ Pause' : '▶ Play';
+      if (playing) {
+        bigPlayOverlay.classList.add('hidden');
+      } else {
+        bigPlayOverlay.classList.remove('hidden');
+        bigPlayLabel.textContent = getCurrentTime() > 0.5
+          ? 'Resume Animated Explainer'
+          : 'Play Animated Explainer (Voiceover + Subtitles)';
+      }
+    }
+
+    document.getElementById('stage-click-area').addEventListener('click', () => {
+      togglePlay();
+    });
+    document.getElementById('btn-big-play').addEventListener('click', (e) => {
+      e.stopPropagation();
+      togglePlay();
+    });
+    playPauseBtn.addEventListener('click', togglePlay);
+
+    document.getElementById('btn-restart').addEventListener('click', () => {
+      try { audio.currentTime = 0; } catch (_) {}
+      fallbackSec = 0;
+      if (!isPlaying()) togglePlay();
+    });
+
+    muteBtn.addEventListener('click', () => {
+      audio.muted = !audio.muted;
+      muteBtn.textContent = audio.muted ? '🔇 Muted' : '🔊 Voice ON';
+    });
+
+    speedSel.addEventListener('change', (e) => {
+      audio.playbackRate = Number(e.target.value);
+    });
+
+    ccBtn.addEventListener('click', () => {
+      ccModeIdx = (ccModeIdx + 1) % CC_MODES.length;
+      const mode = CC_MODES[ccModeIdx];
+      ccBtn.textContent = CC_LABELS[mode];
+      subDock.classList.toggle('off', mode === 'off');
+    });
+
+    scrubber.addEventListener('input', (e) => {
+      const v = Number(e.target.value);
+      try { audio.currentTime = v; } catch (_) {}
+      fallbackSec = v;
+    });
+
+    document.getElementById('btn-fullscreen').addEventListener('click', () => {
+      const shell = document.getElementById('player-shell');
+      if (!document.fullscreenElement) {
+        shell.requestFullscreen?.();
+      } else {
+        document.exitFullscreen?.();
+      }
+    });
+
+    window.addEventListener('keydown', (e) => {
+      if (e.code === 'Space' && document.activeElement?.tagName !== 'INPUT' && document.activeElement?.tagName !== 'SELECT') {
+        e.preventDefault();
+        togglePlay();
+      }
+    });
+
+    audio.addEventListener('play', syncButtons);
+    audio.addEventListener('pause', syncButtons);
+    audio.addEventListener('ended', () => {
+      fallbackPlaying = false;
+      syncButtons();
+    });
+
+    // High-DPI Daylight Canvas Helpers
+    function roundRect(x, y, w, h, r, fill, stroke, lineW = 1.5) {
+      ctx.beginPath();
+      ctx.roundRect(x, y, w, h, r);
+      if (fill) {
+        ctx.fillStyle = fill;
+        ctx.fill();
+      }
+      if (stroke) {
+        ctx.strokeStyle = stroke;
+        ctx.lineWidth = lineW;
+        ctx.stroke();
+      }
+    }
+
+    function pill(x, y, text, bg, fg, border) {
+      ctx.font = '700 13px "Plus Jakarta Sans", sans-serif';
+      const tw = ctx.measureText(text).width + 24;
+      roundRect(x, y, tw, 28, 14, bg, border, 1.2);
+      ctx.fillStyle = fg;
+      ctx.fillText(text, x + 12, y + 18.5);
+      return tw;
+    }
+
+    function drawFlowLine(x1, y1, x2, y2, color, t, speed = 90) {
+      ctx.save();
+      ctx.strokeStyle = color + '33';
+      ctx.lineWidth = 5;
+      ctx.lineCap = 'round';
+      ctx.beginPath();
+      ctx.moveTo(x1, y1);
+      ctx.lineTo(x2, y2);
+      ctx.stroke();
+
+      ctx.strokeStyle = color;
+      ctx.lineWidth = 2.5;
+      ctx.setLineDash([10, 10]);
+      ctx.lineDashOffset = -(t * speed);
+      ctx.beginPath();
+      ctx.moveTo(x1, y1);
+      ctx.lineTo(x2, y2);
+      ctx.stroke();
+
+      // Glowing packet dot
+      const frac = ((t * 0.75) % 1);
+      const px = x1 + (x2 - x1) * frac;
+      const py = y1 + (y2 - y1) * frac;
+      ctx.setLineDash([]);
+      ctx.fillStyle = color;
+      ctx.beginPath();
+      ctx.arc(px, py, 6, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.restore();
+    }
+
+    function drawTopBar(sc, t, playing) {
+      roundRect(0, 0, 1280, 76, 0, '#ffffff', null);
+      ctx.strokeStyle = '#e2e8f0';
+      ctx.lineWidth = 1.5;
+      ctx.beginPath();
+      ctx.moveTo(0, 76);
+      ctx.lineTo(1280, 76);
+      ctx.stroke();
+
+      // Crest
+      roundRect(28, 16, 44, 44, 11, sc.color, null);
+      ctx.fillStyle = '#ffffff';
+      ctx.font = '800 18px "Plus Jakarta Sans", sans-serif';
+      ctx.fillText('FV', 39, 44);
+
+      ctx.fillStyle = sc.color;
+      ctx.font = '800 12px "JetBrains Mono", monospace';
+      ctx.fillText(sc.stage, 86, 32);
+
+      ctx.fillStyle = '#0f172a';
+      ctx.font = '800 20px "Plus Jakarta Sans", sans-serif';
+      ctx.fillText(sc.title, 86, 57);
+
+      // Voiceover equalizer bars top-right
+      const eqX = 1090;
+      roundRect(eqX - 14, 18, 174, 40, 20, '#f8fafc', '#e2e8f0', 1.2);
+      for (let i = 0; i < 6; i++) {
+        const amp = playing ? (8 + Math.abs(Math.sin(t * 7 + i * 1.1)) * 16) : 6;
+        roundRect(eqX + i * 8, 38 - amp / 2, 5, amp, 2.5, sc.color, null);
+      }
+      ctx.fillStyle = '#334155';
+      ctx.font = '700 12.5px "JetBrains Mono", monospace';
+      ctx.fillText(`Scene ${sc.id}/6`, eqX + 60, 43);
+    }
+
+    // SCENE 1: Classroom Hardware & Eye-Level Capture
+    function drawScene1(t, localFrac) {
+      // Left: Isometric/Cross-Section Bright White Classroom
+      roundRect(36, 98, 760, 500, 20, '#ffffff', '#dbeafe', 2);
+      roundRect(36, 98, 760, 8, 4, '#2563eb', null);
+
+      // Ceiling line + Ceiling Backup Mic (#1)
+      ctx.strokeStyle = '#cbd5e1';
+      ctx.lineWidth = 2;
+      ctx.beginPath();
+      ctx.moveTo(64, 146);
+      ctx.lineTo(764, 146);
+      ctx.stroke();
+
+      // Crossed-out ceiling CCTV warning top-right of room
+      roundRect(566, 112, 210, 28, 14, '#fff1f2', '#fecdd3', 1.2);
+      ctx.fillStyle = '#e11d48';
+      ctx.font = '700 11.5px "Plus Jakarta Sans", sans-serif';
+      ctx.fillText('✕ NO 11ft Ceiling CCTV Angle!', 580, 130);
+
+      // Ceiling Backup Mic
+      roundRect(270, 146, 28, 30, 8, '#ecfdf5', '#059669', 2);
+      pill(308, 150, '① Ceiling Backup Mic (1.4s Safety)', '#ecfdf5', '#047857', '#a7f3d0');
+
+      // Smartboard on left wall
+      roundRect(68, 200, 250, 165, 12, '#eff6ff', '#2563eb', 2.5);
+      roundRect(68, 200, 250, 32, 8, '#2563eb', null);
+      ctx.fillStyle = '#ffffff';
+      ctx.font = '700 12px "Plus Jakarta Sans", sans-serif';
+      ctx.fillText('② SMARTBOARD 1080p60 RTSP', 82, 220);
+
+      ctx.fillStyle = '#1e3a8a';
+      ctx.font = '700 13.5px "JetBrains Mono", monospace';
+      ctx.fillText('NPV = Σ CF_t / (1+WACC)^t', 84, 266);
+      ctx.fillStyle = '#059669';
+      ctx.fillText('CAPM Ke = 14.35%', 84, 296);
+      // Animated curve on board
+      ctx.strokeStyle = '#2563eb';
+      ctx.lineWidth = 3;
+      ctx.beginPath();
+      ctx.moveTo(86, 342);
+      const prog = 0.4 + 0.6 * Math.min(1, localFrac * 1.8);
+      ctx.quadraticCurveTo(170, 336, 86 + 195 * prog, 342 - 40 * prog);
+      ctx.stroke();
+
+      // Professor + Podium + Wireless Collar Mic (#3)
+      ctx.fillStyle = '#fde68a';
+      ctx.beginPath();
+      ctx.arc(230, 405, 24, 0, Math.PI * 2);
+      ctx.fill();
+      roundRect(200, 432, 60, 66, 14, '#1d4ed8', null);
+      roundRect(184, 480, 96, 82, 8, '#f59e0b', '#d97706', 2);
+      ctx.fillStyle = '#ffffff';
+      ctx.font = '700 11.5px "Plus Jakarta Sans", sans-serif';
+      ctx.fillText('PODIUM', 208, 524);
+
+      // Glowing green wireless collar mic dot + waves
+      ctx.fillStyle = '#059669';
+      ctx.beginPath();
+      ctx.arc(238, 444, 6, 0, Math.PI * 2);
+      ctx.fill();
+      for (let r = 1; r <= 3; r++) {
+        const rad = 10 + ((t * 22 + r * 9) % 28);
+        ctx.strokeStyle = `rgba(5, 150, 105, ${1 - rad / 40})`;
+        ctx.lineWidth = 2;
+        ctx.beginPath();
+        ctx.arc(238, 444, rad, -0.8, 0.8);
+        ctx.stroke();
+      }
+      pill(70, 376, '③ 48kHz Collar Mic', '#ecfdf5', '#047857', '#a7f3d0');
+
+      // Row-3 Eye-Level 4K Camera (#5) at 5.8 ft height
+      const camX = 640, camY = 392;
+      // Eye-level sightline cone
+      ctx.fillStyle = 'rgba(37, 99, 235, 0.08)';
+      ctx.beginPath();
+      ctx.moveTo(camX, camY + 18);
+      ctx.lineTo(256, 368);
+      ctx.lineTo(256, 456);
+      ctx.closePath();
+      ctx.fill();
+
+      ctx.strokeStyle = '#2563eb';
+      ctx.setLineDash([6, 6]);
+      ctx.lineWidth = 2;
+      ctx.beginPath();
+      ctx.moveTo(camX, camY + 18);
+      ctx.lineTo(256, 405);
+      ctx.stroke();
+      ctx.setLineDash([]);
+
+      roundRect(camX, camY, 112, 46, 10, '#eff6ff', '#2563eb', 2.5);
+      ctx.fillStyle = '#1d4ed8';
+      ctx.font = '800 12px "Plus Jakarta Sans", sans-serif';
+      ctx.fillText('4K STARVIS-2', camX + 14, camY + 20);
+      ctx.font = '600 10.5px "JetBrains Mono", monospace';
+      ctx.fillStyle = '#059669';
+      ctx.fillText('256GB SD Inside', camX + 11, camY + 36);
+      pill(535, 352, '⑤ 5.8 ft Row-3 Eye-Level Cam', '#eff6ff', '#1d4ed8', '#bfdbfe');
+
+      // 43" Hybrid Return Display (#4)
+      roundRect(410, 470, 150, 88, 10, '#ecfeff', '#0891b2', 2);
+      ctx.fillStyle = '#0e7490';
+      ctx.font = '700 11.5px "Plus Jakarta Sans", sans-serif';
+      ctx.fillText('④ 43" Hybrid Cohort TV', 420, 492);
+      for (let p = 0; p < 3; p++) {
+        roundRect(424 + p * 42, 504, 34, 38, 6, '#ffffff', '#a5f3fc', 1.2);
+        ctx.fillStyle = '#0891b2';
+        ctx.beginPath();
+        ctx.arc(441 + p * 42, 518, 7, 0, Math.PI * 2);
+        ctx.fill();
+      }
+
+      // Right Column: Key Takeaways
+      const cards = [
+        ['9:59 AM · Zero Faculty Login', 'Walk in, clip the magnetic collar mic & teach—no laptop login or Start button.', '#2563eb', '#eff6ff'],
+        ['5.8 ft Human Eye-Contact', 'Side-wall Row-3 mount looks straight into faculty eyes (never top-of-head CCTV).', '#059669', '#ecfdf5'],
+        ['100% Glare-Free Equations', 'Direct 1080p60 Smartboard RTSP / PoE HDMI Loop-Out keeps every formula razor-sharp.', '#0891b2', '#ecfeff'],
+        ['Zero Desktop PCs in Rooms', 'No noisy fans, capture cards, or Windows updates inside any of the 5 classrooms.', '#d97706', '#fffbeb'],
+      ];
+      cards.forEach(([h, sub, col, tint], idx) => {
+        const y = 98 + idx * 127;
+        roundRect(820, y, 424, 114, 16, '#ffffff', '#e2e8f0', 1.5);
+        roundRect(820, y, 8, 114, 4, col, null);
+        roundRect(844, y + 16, 28, 28, 8, tint, null);
+        ctx.fillStyle = col;
+        ctx.font = '800 14px "Plus Jakarta Sans", sans-serif';
+        ctx.fillText(String(idx + 1), 853, y + 35);
+        ctx.fillStyle = '#0f172a';
+        ctx.font = '800 16px "Plus Jakarta Sans", sans-serif';
+        ctx.fillText(h, 884, y + 35);
+        ctx.fillStyle = '#475569';
+        ctx.font = '500 13px "Plus Jakarta Sans", sans-serif';
+        wrapCanvasText(sub, 844, y + 64, 382, 20);
+      });
+    }
+
+    // SCENE 2: Single-Cable PoE+ Network & Online UPS
+    function drawScene2(t) {
+      // Left: Classroom Devices
+      roundRect(40, 110, 310, 470, 20, '#ffffff', '#dbeafe', 2);
+      roundRect(40, 110, 310, 8, 4, '#2563eb', null);
+      ctx.fillStyle = '#0f172a';
+      ctx.font = '800 18px "Plus Jakarta Sans", sans-serif';
+      ctx.fillText('Classroom Endpoints', 64, 150);
+      ctx.fillStyle = '#64748b';
+      ctx.font = '600 12.5px "Plus Jakarta Sans", sans-serif';
+      ctx.fillText('Zero 230V Wall Adapters Needed', 64, 172);
+
+      const devs = [
+        ['4K STARVIS-2 PoE Cam', 'Ch1 Collar + Ch2 Ceiling Audio', '#2563eb', 202],
+        ['Smartboard / PoE Encoder', '1080p60 RTSP Digital Screen', '#0891b2', 318],
+        ['RM-LAB3 Overhead 60fps', 'Practical Workbench PoE Cam', '#059669', 434],
+      ];
+      devs.forEach(([t1, t2, col, y]) => {
+        roundRect(62, y, 266, 92, 14, '#f8fbff', col, 1.8);
+        ctx.fillStyle = '#0f172a';
+        ctx.font = '700 15px "Plus Jakarta Sans", sans-serif';
+        ctx.fillText(t1, 80, y + 36);
+        ctx.fillStyle = '#475569';
+        ctx.font = '500 12.5px "Plus Jakarta Sans", sans-serif';
+        ctx.fillText(t2, 80, y + 60);
+      });
+
+      // Center: Magnified Single Cat6 PoE+ Conduit
+      roundRect(388, 178, 464, 240, 22, '#ffffff', '#f59e0b', 2.5);
+      pill(416, 198, '1 SINGLE PURE-COPPER CAT6 CABLE', '#fffbeb', '#b45309', '#fde68a');
+
+      // Lane 1: 48V Power going LEFT into classroom
+      roundRect(416, 246, 408, 60, 12, '#fffbeb', '#fde68a', 1.5);
+      ctx.fillStyle = '#b45309';
+      ctx.font = '700 13.5px "Plus Jakarta Sans", sans-serif';
+      ctx.fillText('⚡ 48V PoE+ Power (IEEE 802.3at)  ←  Feeds Camera & Encoder', 432, 272);
+      drawFlowLine(805, 290, 435, 290, '#d97706', t, 110);
+
+      // Lane 2: 4K Video + Dual Audio going RIGHT to Switch
+      roundRect(416, 324, 408, 68, 12, '#eff6ff', '#bfdbfe', 1.5);
+      ctx.fillStyle = '#1d4ed8';
+      ctx.font = '700 13.5px "Plus Jakarta Sans", sans-serif';
+      ctx.fillText('🎥 4K H.265 Video + 48kHz Stereo Audio  →  Switch', 432, 350);
+      drawFlowLine(435, 372, 805, 372, '#2563eb', t, 110);
+
+      // Isolated VLAN Shield bottom-center
+      roundRect(388, 440, 464, 140, 18, '#ecfdf5', '#a7f3d0', 1.8);
+      ctx.fillStyle = '#047857';
+      ctx.font = '800 16px "Plus Jakarta Sans", sans-serif';
+      ctx.fillText('🛡 Isolated Capture VLAN 40 (192.168.40.0/24)', 414, 476);
+      ctx.fillStyle = '#334155';
+      ctx.font = '500 13px "Plus Jakarta Sans", sans-serif';
+      wrapCanvasText('Student Wi-Fi congestion can never touch classroom RTSP camera feeds. NTP locks timestamps within <10 ms.', 414, 504, 416, 21);
+
+      // Right: Corridor Managed PoE+ Switch + 2kVA Online UPS
+      roundRect(890, 110, 350, 470, 20, '#ffffff', '#cbd5e1', 2);
+      roundRect(890, 110, 350, 8, 4, '#d97706', null);
+
+      roundRect(914, 148, 302, 178, 16, '#f8fafc', '#2563eb', 2);
+      ctx.fillStyle = '#0f172a';
+      ctx.font = '800 16px "Plus Jakarta Sans", sans-serif';
+      ctx.fillText('Managed Gigabit PoE+ Switch', 932, 180);
+      ctx.fillStyle = '#475569';
+      ctx.font = '600 12px "JetBrains Mono", monospace';
+      ctx.fillText('TP-Link Omada L2+ · SNMP Ready', 932, 202);
+      // Animated green RJ45 LED ports
+      for (let p = 0; p < 8; p++) {
+        const px = 932 + p * 34;
+        roundRect(px, 224, 26, 24, 5, '#eff6ff', '#93c5fd', 1.2);
+        const blink = (Math.floor(t * 8 + p) % 3 !== 0);
+        ctx.fillStyle = blink ? '#059669' : '#34d399';
+        ctx.beginPath();
+        ctx.arc(px + 13, 236, 4.5, 0, Math.PI * 2);
+        ctx.fill();
+      }
+      pill(932, 272, '1 Gbps Trunk → GPU Server', '#eff6ff', '#1d4ed8', '#bfdbfe');
+
+      // 2 kVA Online UPS
+      roundRect(914, 352, 302, 204, 16, '#fffbeb', '#f59e0b', 2);
+      ctx.fillStyle = '#b45309';
+      ctx.font = '800 16.5px "Plus Jakarta Sans", sans-serif';
+      ctx.fillText('🔋 2 kVA Online Sinewave UPS', 932, 386);
+      ctx.fillStyle = '#0f172a';
+      ctx.font = '700 24px "JetBrains Mono", monospace';
+      ctx.fillText('0.0 ms Transfer', 932, 424);
+      ctx.fillStyle = '#475569';
+      ctx.font = '500 13px "Plus Jakarta Sans", sans-serif';
+      wrapCanvasText('Double-conversion battery keeps switches, cameras & server continuously ON during mains-to-DG switchovers.', 932, 456, 268, 20);
+    }
+
+    // SCENE 3: Shared 25-Room GPU Media Server
+    function drawScene3(t) {
+      // Top-Left Hero Server Box
+      roundRect(40, 104, 460, 482, 20, '#ffffff', '#0891b2', 2.5);
+      roundRect(40, 104, 460, 9, 4, '#0891b2', null);
+      pill(66, 130, '1 SERVER = UP TO 25 CLASSROOMS', '#ecfeff', '#0e7490', '#a5f3fc');
+
+      ctx.fillStyle = '#0f172a';
+      ctx.font = '800 22px "Plus Jakarta Sans", sans-serif';
+      ctx.fillText('Campus Edge AI GPU Server', 66, 188);
+      ctx.fillStyle = '#475569';
+      ctx.font = '600 13px "JetBrains Mono", monospace';
+      ctx.fillText('Ubuntu 24.04 LTS · 192.168.40.10', 66, 212);
+
+      // Hardware specs box
+      roundRect(66, 232, 408, 146, 14, '#f8fbff', '#dbeafe', 1.5);
+      const specs = [
+        '• GPU: NVIDIA RTX 4060 Ti (16 GB VRAM)',
+        '• CPU: AMD Ryzen 9 7900 (12C / 24T) · 64GB DDR5',
+        '• Storage: 2TB NVMe Gen4 + 8TB Enterprise HDD',
+        '• Monthly Cloud AI Subscription Fee: ₹0 / month',
+      ];
+      ctx.font = '600 13.5px "Plus Jakarta Sans", sans-serif';
+      specs.forEach((sp, i) => {
+        ctx.fillStyle = i === 3 ? '#047857' : '#1e293b';
+        ctx.fillText(sp, 84, 262 + i * 28);
+      });
+
+      // VRAM Meter
+      ctx.fillStyle = '#0f172a';
+      ctx.font = '700 13px "Plus Jakarta Sans", sans-serif';
+      ctx.fillText('VRAM Headroom (5 Pilot Rooms Active = 3.6 GB / 16 GB):', 66, 408);
+      roundRect(66, 420, 408, 22, 11, '#e2e8f0', null);
+      roundRect(66, 420, 98, 22, 11, '#0891b2', null);
+      ctx.fillStyle = '#0e7490';
+      ctx.font = '700 12px "JetBrains Mono", monospace';
+      ctx.fillText('22.5% Used · 20 More Rooms Ready at ₹0 Server Cost!', 66, 464);
+
+      // Animated Noise Reduction Waveform inside Server Card
+      roundRect(66, 484, 408, 80, 12, '#ecfdf5', '#a7f3d0', 1.5);
+      ctx.fillStyle = '#047857';
+      ctx.font = '700 12px "Plus Jakarta Sans", sans-serif';
+      ctx.fillText('DeepFilterNet3 Live AC Rumble Strip (−28 dB):', 82, 506);
+      ctx.strokeStyle = '#e11d48';
+      ctx.lineWidth = 2;
+      ctx.beginPath();
+      for (let x = 0; x < 150; x += 4) {
+        const y = 538 + Math.sin(x * 0.4 + t * 14) * 14;
+        if (x === 0) ctx.moveTo(84 + x, y); else ctx.lineTo(84 + x, y);
+      }
+      ctx.stroke();
+      ctx.fillStyle = '#64748b';
+      ctx.font = '700 13px "Plus Jakarta Sans", sans-serif';
+      ctx.fillText('→', 248, 542);
+      ctx.strokeStyle = '#059669';
+      ctx.lineWidth = 2.5;
+      ctx.beginPath();
+      for (let x = 0; x < 170; x += 4) {
+        const y = 538 + Math.sin(x * 0.12 + t * 6) * 5;
+        if (x === 0) ctx.moveTo(276 + x, y); else ctx.lineTo(276 + x, y);
+      }
+      ctx.stroke();
+
+      // Right: 4 AI & Security Engines
+      const engines = [
+        ['1. MediaMTX + FFmpeg Dual Frame-Sync', 'Locks 4K Eye-Level Prof + 1080p60 Whiteboard within <10 ms over RTSP.', '#2563eb', '#eff6ff'],
+        ['2. Whisper Bilingual Subtitles (EN + हिन्दी)', 'Auto-generates timestamped English & Hindi WebVTT captions + 5-min Audio Brief.', '#059669', '#ecfdf5'],
+        ['3. Smartboard Formula OCR & Chapters', 'Indexes NPV, CAPM & WACC equations on the board so students click to copy.', '#d97706', '#fffbeb'],
+        ['4. Layer-7 Super Admin Zero-Leak Vault', 'Stores Master PDFs outside web folders; raw downloads return HTTP 403.', '#e11d48', '#fff1f2'],
+      ];
+      engines.forEach(([title, desc, col, bg], i) => {
+        const y = 104 + i * 124;
+        drawFlowLine(500, 290, 548, y + 55, col, t + i * 0.2, 85);
+        roundRect(548, y, 692, 108, 16, '#ffffff', col, 1.8);
+        roundRect(548, y, 10, 108, 4, col, null);
+        roundRect(574, y + 18, 640, 30, 8, bg, null);
+        ctx.fillStyle = col;
+        ctx.font = '800 16px "Plus Jakarta Sans", sans-serif';
+        ctx.fillText(title, 586, y + 39);
+        ctx.fillStyle = '#475569';
+        ctx.font = '500 13.5px "Plus Jakarta Sans", sans-serif';
+        ctx.fillText(desc, 576, y + 76);
+      });
+    }
+
+    // SCENE 4: Triple Auto-Failover & Self-Healing NOC
+    function drawScene4(t, localFrac) {
+      const cols = [
+        {
+          x: 40,
+          badge: 'FAILOVER #1 · AUDIO',
+          title: '1.4s Ceiling Mic Takeover',
+          fault: 'Collar Mic Ch-1 Muted / Uncharged',
+          heal: 'Overhead Condenser Ch-2 Active!',
+          metric: '1.4 sec',
+          desc: 'Zero mute recordings even if faculty forget to wear or charge the clip mic.',
+          accent: '#059669',
+        },
+        {
+          x: 446,
+          badge: 'FAILOVER #2 · NETWORK (ANR)',
+          title: '256 GB Camera SD Backfill',
+          fault: 'Corridor Cat6 LAN Unplugged',
+          heal: '100% Gap Auto-Stitched (0 Lost Frames)',
+          metric: '256 GB SD',
+          desc: 'Industrial MicroSDXC inside every camera records offline and merges back automatically.',
+          accent: '#2563eb',
+        },
+        {
+          x: 852,
+          badge: 'FAILOVER #3 · POWER & SNMP',
+          title: '17s Autonomous Port Reboot',
+          fault: 'Frozen Camera / Mains Power Drop',
+          heal: '0ms UPS + SNMP PoE Cycle Restored',
+          metric: '17 sec · 0 Tickets',
+          desc: 'NOC Agent 2 cycles switch PoE power via SNMP and restores 4K capture automatically.',
+          accent: '#d97706',
+        },
+      ];
+
+      // Cycle fault -> healed state smoothly
+      const healedPhase = (t % 5.0) > 1.6;
+
+      cols.forEach((c) => {
+        roundRect(c.x, 106, 388, 478, 20, '#ffffff', healedPhase ? c.accent : '#fda4af', 2.2);
+        roundRect(c.x, 106, 388, 9, 4, healedPhase ? c.accent : '#e11d48', null);
+
+        pill(c.x + 24, 134, c.badge, '#f8fafc', c.accent, '#cbd5e1');
+        ctx.fillStyle = '#0f172a';
+        ctx.font = '800 20px "Plus Jakarta Sans", sans-serif';
+        ctx.fillText(c.title, c.x + 24, 194);
+
+        // Fault Box
+        roundRect(c.x + 24, 218, 340, 68, 12, '#fff1f2', '#fecdd3', 1.5);
+        ctx.fillStyle = '#e11d48';
+        ctx.font = '700 12px "JetBrains Mono", monospace';
+        ctx.fillText('SIMULATED FAULT:', c.x + 40, 242);
+        ctx.fillStyle = '#881337';
+        ctx.font = '700 14px "Plus Jakarta Sans", sans-serif';
+        ctx.fillText(c.fault, c.x + 40, 266);
+
+        // Animated Arrow
+        ctx.fillStyle = healedPhase ? '#059669' : '#d97706';
+        ctx.font = '800 22px "Plus Jakarta Sans", sans-serif';
+        ctx.fillText(healedPhase ? '↓  SELF-HEALED AUTOMATICALLY' : '↓  DETECTING...', c.x + 42, 316);
+
+        // Healed Box
+        roundRect(
+          c.x + 24,
+          336,
+          340,
+          96,
+          14,
+          healedPhase ? '#ecfdf5' : '#fffbeb',
+          healedPhase ? '#059669' : '#f59e0b',
+          2
+        );
+        ctx.fillStyle = healedPhase ? '#047857' : '#b45309';
+        ctx.font = '800 24px "JetBrains Mono", monospace';
+        ctx.fillText(c.metric, c.x + 40, 374);
+        ctx.font = '700 14px "Plus Jakarta Sans", sans-serif';
+        ctx.fillText(c.heal, c.x + 40, 406);
+
+        ctx.fillStyle = '#475569';
+        ctx.font = '500 13.5px "Plus Jakarta Sans", sans-serif';
+        wrapCanvasText(c.desc, c.x + 24, 464, 340, 21);
+      });
+    }
+
+    // SCENE 5: Student & Online University Delivery
+    function drawScene5(t) {
+      // Left: Campus Media Server Source Node
+      roundRect(38, 224, 250, 230, 20, '#ffffff', '#0891b2', 2.5);
+      roundRect(38, 224, 250, 8, 4, '#0891b2', null);
+      ctx.fillStyle = '#0f172a';
+      ctx.font = '800 17px "Plus Jakarta Sans", sans-serif';
+      ctx.fillText('Campus Studio Hub', 58, 268);
+      ctx.fillStyle = '#475569';
+      ctx.font = '500 12.5px "Plus Jakarta Sans", sans-serif';
+      wrapCanvasText('Streams live WebRTC, adaptive HLS, 18 MB/hr audio & watermarked Canvas sheets.', 58, 296, 210, 20);
+      pill(58, 396, 'Zero Login Trial Ready', '#ecfdf5', '#047857', '#a7f3d0');
+
+      const targets = [
+        {
+          y: 98,
+          col: '#0891b2',
+          bg: '#ecfeff',
+          badge: 'LIVE < 0.5s WEBRTC',
+          title: 'Online University Cohort (DEB-ID)',
+          desc: 'Two-way live classroom Q&A (340 ms latency) + all 4 UGC-DEB quadrants auto-packaged.',
+        },
+        {
+          y: 222,
+          col: '#2563eb',
+          bg: '#eff6ff',
+          badge: '360p–4K HLS + 18 MB/hr AUDIO',
+          title: 'Dual-Stream Replay on Any Phone or Laptop',
+          desc: 'Split Whiteboard + Professor player, EN/HI subtitles, clickable formulas & 5-min Audio Brief.',
+        },
+        {
+          y: 346,
+          col: '#059669',
+          bg: '#ecfdf5',
+          badge: '10s GUARD + ₹0 DUTY + 5s BITMASK',
+          title: 'Fair Student Passes & Deduplicated ERP Attendance',
+          desc: '10s connection check protects free passes; ₹0 sports waivers; 12-bin bitmask blocks fake replays.',
+        },
+        {
+          y: 470,
+          col: '#e11d48',
+          bg: '#fff1f2',
+          badge: 'WATERMARKED CANVAS · HTTP 403',
+          title: 'Zero-Download Academic Reading Room',
+          desc: 'Case studies, notes & slides stream on HTML5 Canvas—print, right-click & raw PDF exports blocked.',
+        },
+      ];
+
+      targets.forEach((tg, i) => {
+        drawFlowLine(288, 338, 368, tg.y + 54, tg.col, t + i * 0.25, 95);
+        roundRect(368, tg.y, 872, 108, 16, '#ffffff', tg.col, 1.8);
+        roundRect(368, tg.y, 9, 108, 4, tg.col, null);
+        pill(394, tg.y + 14, tg.badge, tg.bg, tg.col, tg.col + '44');
+        ctx.fillStyle = '#0f172a';
+        ctx.font = '800 16.5px "Plus Jakarta Sans", sans-serif';
+        ctx.fillText(tg.title, 394, tg.y + 64);
+        ctx.fillStyle = '#475569';
+        ctx.font = '500 13px "Plus Jakarta Sans", sans-serif';
+        ctx.fillText(tg.desc, 394, tg.y + 88);
+      });
+    }
+
+    // SCENE 6: Full 4-Stage Panorama & ₹5.37L Pilot Summary
+    function drawScene6(t) {
+      const stages = [
+        { x: 40, col: '#2563eb', num: 'STAGE 1', name: '5 Pilot Classrooms', price: '₹3.36 Lakhs', items: ['RM-101 MBA Cinema', 'RM-204 Hybrid + 43" TV', 'RM-LAB3 3-Cam 60fps', 'RM-302 HDMI + RM-B201'] },
+        { x: 348, col: '#d97706', num: 'STAGE 2', name: 'Single Cat6 PoE+ & UPS', price: '₹0.46 Lakhs', items: ['1 Cable = Power + 4K', 'Managed VLAN 40 Switches', '2 kVA Online UPS (0 ms)', 'SNMP Remote Port Reset'] },
+        { x: 656, col: '#0891b2', num: 'STAGE 3', name: '25-Room GPU Server', price: '₹1.55 Lakhs', items: ['RTX 4060 Ti 16GB VRAM', '−28dB AC Filter + VTT', 'Layer-7 403 Vault Lock', '₹0/mo Cloud AI Bill'] },
+        { x: 964, col: '#059669', num: 'STAGE 4', name: '6-Screen Live Studio', price: '100% Ready', items: ['Dual Classroom & Passes', '403 Reading Room Vault', '19s WhatsApp Cover', 'RBAC + LMS + NOC API'] },
+      ];
+
+      stages.forEach((st, idx) => {
+        if (idx < 3) {
+          drawFlowLine(st.x + 276, 285, stages[idx + 1].x, 285, st.col, t + idx * 0.2, 80);
+        }
+        roundRect(st.x, 114, 276, 336, 18, '#ffffff', st.col, 2.2);
+        roundRect(st.x, 114, 276, 8, 4, st.col, null);
+        pill(st.x + 20, 138, st.num, '#f8fafc', st.col, st.col + '55');
+        ctx.fillStyle = '#0f172a';
+        ctx.font = '800 18px "Plus Jakarta Sans", sans-serif';
+        ctx.fillText(st.name, st.x + 20, 194);
+        ctx.fillStyle = st.col;
+        ctx.font = '800 20px "JetBrains Mono", monospace';
+        ctx.fillText(st.price, st.x + 20, 224);
+
+        ctx.fillStyle = '#334155';
+        ctx.font = '600 13px "Plus Jakarta Sans", sans-serif';
+        st.items.forEach((it, j) => {
+          roundRect(st.x + 18, 246 + j * 44, 240, 34, 8, '#f8fbff', '#e2e8f0', 1);
+          ctx.fillStyle = '#1e293b';
+          ctx.fillText('✓ ' + it, st.x + 28, 268 + j * 44);
+        });
+      });
+
+      // Grand Total Banner
+      roundRect(40, 474, 1200, 108, 18, '#ecfdf5', '#059669', 2.2);
+      ctx.fillStyle = '#047857';
+      ctx.font = '800 22px "Plus Jakarta Sans", sans-serif';
+      ctx.fillText('Complete 5-Room Pilot + Shared 25-Room GPU Server: ₹5,37,000 (₹5.37 Lakhs One-Time)', 68, 518);
+      ctx.fillStyle = '#334155';
+      ctx.font = '600 14.5px "Plus Jakarta Sans", sans-serif';
+      ctx.fillText('Expanding from 5 rooms to 25 rooms requires ZERO new server purchase — click below to launch the Full 6-Screen Working Studio Trial!', 68, 552);
+    }
+
+    function wrapCanvasText(text, x, y, maxW, lineH) {
+      const words = text.split(' ');
+      let line = '';
+      let cy = y;
+      for (const w of words) {
+        const test = line ? line + ' ' + w : w;
+        if (ctx.measureText(test).width > maxW) {
+          ctx.fillText(line, x, cy);
+          line = w;
+          cy += lineH;
+        } else {
+          line = test;
+        }
+      }
+      if (line) ctx.fillText(line, x, cy);
+    }
+
+    function renderLoop(nowTs) {
+      const dt = Math.min(0.1, (nowTs - lastRafTs) / 1000);
+      lastRafTs = nowTs;
+
+      if (fallbackPlaying && (isNaN(audio.duration) || audio.paused)) {
+        fallbackSec += dt * Number(speedSel.value || 1);
+        if (fallbackSec >= MANIFEST.totalDuration) {
+          fallbackSec = MANIFEST.totalDuration;
+          fallbackPlaying = false;
+          syncButtons();
+        }
+      }
+
+      const cur = getCurrentTime();
+      const animClock = nowTs / 1000;
+
+      // Update scrubber & timer
+      scrubber.value = String(cur);
+      timeCurEl.textContent = fmtSec(cur);
+
+      // Find active scene & cue
+      let activeSceneIdx = 0;
+      for (let i = 0; i < MANIFEST.scenes.length; i++) {
+        if (cur >= MANIFEST.scenes[i].start && cur <= MANIFEST.scenes[i].end + 0.05) {
+          activeSceneIdx = i;
+          break;
+        }
+      }
+      const sc = MANIFEST.scenes[activeSceneIdx];
+      const localFrac = Math.max(0, Math.min(1, (cur - sc.start) / Math.max(1, sc.end - sc.start)));
+
+      // Highlight active chapter button
+      MANIFEST.scenes.forEach((_, idx) => {
+        const el = document.getElementById('chap-btn-' + idx);
+        if (el) el.classList.toggle('active', idx === activeSceneIdx);
+      });
+
+      // Find active subtitle cue
+      let activeCue = sc.cues[0];
+      for (const c of sc.cues) {
+        if (cur >= c.start && cur <= c.end + 0.05) {
+          activeCue = c;
+          break;
+        }
+      }
+      const ccMode = CC_MODES[ccModeIdx];
+      if (ccMode === 'en') {
+        subEnEl.style.display = 'block';
+        subHiEl.style.display = 'none';
+        subEnEl.textContent = activeCue.en;
+      } else if (ccMode === 'hi') {
+        subEnEl.style.display = 'none';
+        subHiEl.style.display = 'block';
+        subHiEl.textContent = activeCue.hi;
+      } else if (ccMode === 'both') {
+        subEnEl.style.display = 'block';
+        subHiEl.style.display = 'block';
+        subEnEl.textContent = activeCue.en;
+        subHiEl.textContent = activeCue.hi;
+      }
+
+      // Draw Crisp Daylight Canvas Frame
+      ctx.fillStyle = '#f4f7fc';
+      ctx.fillRect(0, 0, 1280, 720);
+
+      drawTopBar(sc, animClock, isPlaying());
+
+      if (sc.id === 1) drawScene1(animClock, localFrac);
+      else if (sc.id === 2) drawScene2(animClock);
+      else if (sc.id === 3) drawScene3(animClock);
+      else if (sc.id === 4) drawScene4(animClock, localFrac);
+      else if (sc.id === 5) drawScene5(animClock);
+      else drawScene6(animClock);
+
+      // Bottom Progress Ribbon on Canvas
+      ctx.fillStyle = '#e2e8f0';
+      ctx.fillRect(0, 713, 1280, 7);
+      ctx.fillStyle = sc.color;
+      ctx.fillRect(0, 713, Math.max(8, (cur / MANIFEST.totalDuration) * 1280), 7);
+
+      requestAnimationFrame(renderLoop);
+    }
+
+    requestAnimationFrame(renderLoop);
+  </script>
+</body>
+</html>
