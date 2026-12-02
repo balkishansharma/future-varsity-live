@@ -1,0 +1,25 @@
+{
+  "name": "fv-capture-orchestrator",
+  "version": "1.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Timetable-driven start/stop, self-healing ATEM control, sequential GPU post-process queue and QC alerts",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "TZ=Asia/Kolkata vitest run",
+    "start": "TZ=Asia/Kolkata node dist/index.js /etc/fv-capture/config.json"
+  },
+  "dependencies": {
+    "atem-connection": "3.11.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.0",
+    "typescript": "^5.8.3",
+    "vitest": "^5.1.2"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

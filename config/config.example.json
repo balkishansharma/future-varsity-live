@@ -1,0 +1,31 @@
+{
+  "rooms": [
+    { "id": "RM101", "name": "MBA flagship hall", "atemIp": "192.168.40.21", "defaultProgramInput": 1, "enablePipOnStart": true },
+    { "id": "RM204", "name": "Hybrid studio (90 seats)", "atemIp": "192.168.40.22", "defaultProgramInput": 1, "enablePipOnStart": true },
+    { "id": "LAB3",  "name": "NAEMD practical lab", "atemIp": "192.168.40.23", "defaultProgramInput": 1, "enablePipOnStart": true },
+    { "id": "RM302", "name": "Visiting faculty BYOD", "atemIp": "192.168.40.24", "defaultProgramInput": 2, "enablePipOnStart": true },
+    { "id": "B201",  "name": "Block-B hall (120 seats)", "atemIp": "192.168.40.25", "defaultProgramInput": 1, "enablePipOnStart": true }
+  ],
+  "rtmpBase": "rtmp://192.168.40.10:1935/fv",
+  "publishUser": "atem",
+  "publishPass": "CHANGE_ME_PUBLISH_PASS",
+  "preRollSec": 60,
+  "postRollSec": 300,
+  "timetablePath": "/etc/fv-capture/timetable.csv",
+  "alertWebhookUrl": "",
+  "studioIngestUrl": "http://127.0.0.1:4100/api/v1/capture/ingest",
+  "postProcessCommand": [
+    "/usr/bin/python3",
+    "/opt/fv-capture/worker/fv_postprocess.py",
+    "--archive-root", "/srv/fv/archive",
+    "--rec-root", "/srv/fv/recordings",
+    "--rclone-remote", "r2:fv-lectures",
+    "--offsite-publish-only"
+  ],
+  "maxConcurrentJobs": 1,
+  "segmentFlushDelayMs": 5000,
+  "queueStatePath": "/srv/fv/queue-pending.json",
+  "httpPort": 4200,
+  "overrideToken": "CHANGE_ME_TO_A_LONG_RANDOM_STRING",
+  "streamBitrates": [4000000, 6000000]
+}

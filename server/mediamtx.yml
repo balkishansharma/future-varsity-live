@@ -1,0 +1,70 @@
+# Future Varsity campus recording server: MediaMTX configuration.
+# Tested against MediaMTX v1.15.3. Pin the exact version in docker-compose.yml.
+# Every classroom ATEM publishes RTMP to rtmp://192.168.40.10:1935/fv/<room>.
+# MediaMTX records each stream to disk in crash-safe fMP4 (1 s parts, 5 m segments)
+# and re-serves it to online students as WebRTC (sub-second) and low-latency HLS.
+
+logLevel: info
+
+authMethod: internal
+authInternalUsers:
+  # Classroom switchers: may only PUBLISH, only under fv/, only from the AV VLAN 40.
+  - user: atem
+    pass: CHANGE_ME_PUBLISH_PASS
+    ips: ['192.168.40.0/24']
+    permissions:
+      - action: publish
+        path: '~^fv/'
+  # Viewers on campus LAN and through the reverse proxy may READ live streams.
+  - user: any
+    pass:
+    ips: []
+    permissions:
+      - action: read
+        path: '~^fv/'
+  # Local admin API and metrics for monitoring on localhost only.
+  - user: any
+    pass:
+    ips: ['127.0.0.1', '::1']
+    permissions:
+      - action: api
+      - action: metrics
+      - action: playback
+
+rtmp: yes
+rtmpAddress: :1935
+
+rtsp: yes
+rtspAddress: :8554
+
+hls: yes
+hlsAddress: :8888
+hlsVariant: lowLatency
+
+webrtc: yes
+webrtcAddress: :8889
+webrtcLocalUDPAddress: :8189
+
+api: yes
+apiAddress: 127.0.0.1:9997
+
+metrics: yes
+metricsAddress: 127.0.0.1:9998
+
+pathDefaults:
+  record: yes
+  # Folder per room, file per segment; fv_postprocess.py relies on this pattern.
+  recordPath: /srv/fv/recordings/%path/%Y-%m-%d_%H-%M-%S-%f
+  recordFormat: fmp4
+  recordPartDuration: 1s
+  recordSegmentDuration: 5m
+  # Raw segments are a 14-day rolling buffer; fv_postprocess.py files each class into /srv/fv/archive.
+  recordDeleteAfter: 14d
+
+paths:
+  # One entry per classroom. Add rooms 6 to 25 by copying a line.
+  fv/rm101:
+  fv/rm204:
+  fv/lab3:
+  fv/rm302:
+  fv/b201:

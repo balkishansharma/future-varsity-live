@@ -1,0 +1,22 @@
+[Unit]
+Description=Future Varsity capture orchestrator (timetable start/stop, health, GPU queue, alerts)
+After=network-online.target docker.service
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=fvcapture
+Environment=TZ=Asia/Kolkata
+Environment=HF_HOME=/srv/fv/cache/huggingface
+Environment=XDG_CACHE_HOME=/srv/fv/cache
+Environment=FV_WHISPER_CACHE=/srv/fv/cache/whisper
+WorkingDirectory=/opt/fv-capture/orchestrator
+ExecStart=/usr/bin/node dist/index.js /etc/fv-capture/config.json
+Restart=always
+RestartSec=5
+NoNewPrivileges=true
+ProtectSystem=full
+ReadWritePaths=/srv/fv
+
+[Install]
+WantedBy=multi-user.target

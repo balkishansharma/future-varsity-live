@@ -1,0 +1,9 @@
+room_id,days,start,end,course,faculty
+# Edit this file at any time. The orchestrator reloads it within 5 seconds.
+# A broken edit is rejected with an alert and the previous version stays in force.
+RM101,Mon|Wed|Fri,09:30,10:30,MBA-601 Corporate Finance,Dr. A. Rao
+RM101,Mon|Wed|Fri,10:45,11:45,MBA-603 Business Law,Prof. N. Kapoor
+RM204,Tue|Thu,14:00,15:30,MBA-610 Business Analytics,Dr. K. Menon
+LAB3,Sat,10:00,13:00,NAEMD-220 Practical Workshop,Mr. P. Singh
+RM302,Mon|Thu,15:45,16:45,MBA-615 Visiting Practitioner Seminar,Guest Faculty
+B201,Tue|Fri,11:00,12:30,BBA-301 Macroeconomics,Dr. S. Kulkarni

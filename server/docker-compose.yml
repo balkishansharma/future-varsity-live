@@ -1,0 +1,12 @@
+# Campus recording server stack. Run: docker compose up -d
+services:
+  mediamtx:
+    image: bluenviron/mediamtx:1.15.3   # pinned: never use :latest on a production recorder
+    container_name: fv-mediamtx
+    restart: unless-stopped
+    network_mode: host                  # exposes RTMP :1935, RTSP :8554, HLS :8888, WebRTC :8889/tcp + :8189/udp
+    volumes:
+      - ./mediamtx.yml:/mediamtx.yml:ro
+      - /srv/fv/recordings:/srv/fv/recordings
+    environment:
+      - TZ=Asia/Kolkata
